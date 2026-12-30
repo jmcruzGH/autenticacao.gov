@@ -1,3 +1,10 @@
+pteid-mw-jmc (3.16.0+jmc5) resolute; urgency=medium
+
+  * Rebuild for Ubuntu 26.04 LTS (Qt 5.15.18, OpenSSL 3.5,
+    xml-security-c 3.0). No source changes since 3.16.0+jmc4.
+
+ -- JoseMCruz <jmcruz@fe.up.pt>  Wed, 30 Dec 2026 15:00:00 +0000
+
 pteid-mw-jmc (3.16.0+jmc4) noble; urgency=medium
 
   * Sign encrypted PDFs that open without a password (RC4 40/128-bit,

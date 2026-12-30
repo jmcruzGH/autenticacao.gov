@@ -35,7 +35,10 @@ own licence headers (EUPL-1.2, LGPL-3.0, GPL-2.0-or-later, MIT); see
 `pteid-mw-pt/_src/eidmw/debian/copyright` for a summary. All changes in
 this fork are distributed under the same terms.
 
-## Building the Ubuntu 24.04 package
+## Building the Ubuntu package
+
+Version 3.16.0+jmc4 is for Ubuntu 24.04 and 3.16.0+jmc5 for Ubuntu 26.04; the
+source code is the same.
 
 See the build steps in the `ubuntu-packaging` branch history, or:
 
@@ -46,3 +49,8 @@ dpkg-buildpackage -us -uc -b
 ```
 
 The package is written to `pteid-mw-pt/_src/` (one level up).
+
+## Attribution
+
+The changes in this fork were developed for JoseMCruz, December 2026, under his
+supervision, by Claude, Anthropic's AI model.
